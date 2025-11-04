@@ -11,7 +11,7 @@ import {
   Mail,
   Phone,
 } from 'lucide-react';
-import { getManagerStatusFromScore, getStatusColor, FATIGUE_THRESHOLDS } from '../../lib/fatigueThresholds';
+import { getManagerStatusFromScore, FATIGUE_THRESHOLDS } from '../../lib/fatigueThresholds';
 
 interface CrewMember {
   id: string;

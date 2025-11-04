@@ -5,7 +5,6 @@ import Card from '../../components/common/Card';
 import LoadingSpinner from '../../components/common/LoadingSpinner';
 import Button from '../../components/common/Button';
 import { AlertCircle, Users, TrendingUp, Eye } from 'lucide-react';
-import { FATIGUE_THRESHOLDS } from '../../lib/fatigueThresholds';
 import type { Pilot } from '../../types';
 
 const ManagerDashboard: React.FC = () => {
